@@ -10,8 +10,6 @@ This is intended to be a "Living Supplement", allowing for updates as new resour
 
 **Suggest a resource:** Readers are invited to suggest additional resources by [opening an issue](https://github.com/balhanti/reproducible_biostats/issues).
 
-The version of the list that was published at the time of the article can be found [here](https://github.com/balhanti/reproducible_biostats/releases/tag/v1.0). The most recent version can be found [here](https://github.com/balhanti/reproducible_biostats).
-
 A list of contributors to this repository can be found in [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 This repository and all files contained within it are under the [CC-BY-4.0 license](https://creativecommons.org/licenses/by/4.0/). External links are under the respective copyright and licenses as stated on the external sites.
