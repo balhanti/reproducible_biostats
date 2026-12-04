@@ -35,7 +35,7 @@ This repository and all files contained within it are under the [CC-BY-4.0 licen
 
 | Resource | Description |
 |----------|-------------|
-| [QuanTS Reproducibility Checklist (PDF)](files/checklists/QuanTS%20Reproducibility%20Checklist.pdf) | Project checklist for reproducible quantitative projects, created by the [Quantitative Team Science (QuanTS) Program](https://www.quantsprogram.com/). It can be used to assess a unit's current practices and identify gaps before implementation. |
+| [QuanTS Reproducibility Checklist (PDF)](files/checklists/QuanTS_Reproducibility_Checklist.pdf) | Project checklist for reproducible quantitative projects, created by the [Quantitative Team Science (QuanTS) Program](https://www.quantsprogram.com/). It can be used to assess a unit's current practices and identify gaps before implementation. |
 | [Reporting and documentation guidelines for reproducible statistics in research (Link)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11376350/table/T1/) | Checklist for reproducibility considerations in collaborative statistics projects, from [Hochheimer et al. 2024](https://doi.org/10.1002/sta4.653) |
 
 ## Stage 2: Folder Structure (Study Setup)
